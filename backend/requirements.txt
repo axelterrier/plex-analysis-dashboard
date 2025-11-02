@@ -1,0 +1,7 @@
+fastapi
+uvicorn[standard]
+plexapi
+python-dotenv
+lyricsgenius
+mistralai==0.4.2
+websockets
